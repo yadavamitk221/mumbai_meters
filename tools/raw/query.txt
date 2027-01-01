@@ -1,0 +1,13 @@
+[out:json][timeout:120][bbox:18.914,72.818,18.947,72.838];
+(
+  way["highway"~"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|living_street|service|pedestrian|footway|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$"];
+  way["building"];
+  relation["building"];
+  way["natural"~"coastline|water|wood|beach"];
+  way["leisure"~"park|garden|pitch|playground|stadium"];
+  way["landuse"~"grass|recreation_ground|railway"];
+  way["railway"~"rail"];
+  node["highway"="traffic_signals"];
+  node["natural"="tree"];
+);
+out body geom;
